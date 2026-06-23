@@ -2,7 +2,7 @@
 
 Profissional em transição para TI, cursando **Gestão da Tecnologia da Informação** (Unicesumar) com formação em Análise de Dados (Senac RJ).
 
-Tenho mais de 5 anos de experiência corporativa em licitações, gestão contratual e processos — e estou aplicando essa bagagem para construir soluções em automação, operações de TI e análise de dados.
+Tenho mais de 5 anos de experiência corporativa em licitações, gestão contratual e processos, e estou aplicando essa bagagem para construir soluções em automação, operações de TI e análise de dados.
 
 ---
 
